@@ -1,0 +1,41 @@
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.game-container{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    width:300px;
+}
+
+input{
+    padding:10px;
+    width:80%;
+    margin-top:10px;
+}
+
+button{
+    padding:10px 15px;
+    margin:10px 5px;
+    border:none;
+    border-radius:5px;
+    background:#667eea;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#5563d6;
+}
+
+#message{
+    margin-top:15px;
+    font-weight:bold;
+}
